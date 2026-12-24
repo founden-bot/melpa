@@ -1,0 +1,1 @@
+(slashtype :fetcher github :repo "founden-bot/slashtype.el" :files ("slashtype.el"))
